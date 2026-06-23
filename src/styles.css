@@ -1822,6 +1822,14 @@ main {
 }
 
 @media (max-width: 640px) {
+  .brand-name--desktop {
+    display: none;
+  }
+
+  .brand-name--mobile {
+    display: inline;
+  }
+
   .navbar {
     height: 72px;
   }
