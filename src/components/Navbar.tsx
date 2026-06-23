@@ -34,7 +34,8 @@ export const Navbar: React.FC = () => {
             <span className="brand-name brand-name--desktop">
               Samadhai Technologies
             </span>
-            <span className="brand-name brand-name--mobile">Samadhai</span>
+            <span className="brand-name brand-name--mobile">
+              SAMADHAI</span>
           </Link>
         </div>
 
