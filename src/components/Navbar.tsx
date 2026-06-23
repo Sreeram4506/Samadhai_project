@@ -31,7 +31,10 @@ export const Navbar: React.FC = () => {
               alt="Samadhai Technologies logo"
               className="brand-logo"
             />
-            <span className="brand-name">Samadhai Technologies</span>
+            <span className="brand-name brand-name--desktop">
+              Samadhai Technologies
+            </span>
+            <span className="brand-name brand-name--mobile">Samadhai</span>
           </Link>
         </div>
 

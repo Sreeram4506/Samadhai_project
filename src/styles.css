@@ -116,6 +116,10 @@ main {
   color: var(--text-main);
 }
 
+.brand-name--mobile {
+  display: none;
+}
+
 .navbar-center {
   flex: 1;
   display: flex;
@@ -1767,6 +1771,14 @@ main {
 }
 
 @media (max-width: 900px) {
+  .brand-name--desktop {
+    display: none;
+  }
+
+  .brand-name--mobile {
+    display: inline;
+  }
+
   .navbar-inner {
     padding-inline: 18px;
     gap: 16px;
