@@ -220,6 +220,96 @@ main {
   align-items: center;
 }
 
+/* Mobile nav toggle + dropdown */
+.navbar-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 14px;
+  color: var(--text-main);
+  transition: background-color 200ms ease-out, transform 200ms ease-out;
+  z-index: 40;
+}
+
+.navbar-toggle:hover {
+  background: rgba(14, 165, 233, 0.1);
+  transform: translateY(-1px);
+}
+
+.navbar-toggle:active {
+  transform: translateY(0);
+}
+
+.navbar-toggle-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.navbar-mobile-panel {
+  display: none;
+}
+
+.navbar-mobile-panel.open {
+  display: block;
+}
+
+.nav-mobile-list {
+  list-style: none;
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-mobile-item {
+  width: 100%;
+}
+
+.nav-mobile-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-medium);
+  text-decoration: none;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  transition: all 200ms ease-out;
+  font-weight: 600;
+}
+
+.nav-mobile-link:hover {
+  color: var(--accent-primary);
+  border-color: rgba(37, 99, 235, 0.25);
+  transform: translateY(-1px);
+}
+
+.nav-mobile-link.active {
+  color: var(--accent-primary);
+  background: linear-gradient(135deg, var(--accent-primary-soft), rgba(14, 165, 233, 0.1));
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+/* Ensure dropdown sits under the fixed navbar without overlapping content */
+.navbar-mobile-panel {
+  position: absolute;
+  top: 88px; /* matches default .navbar height */
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: rgba(255, 255, 255, 0.7);
+  border-top: 1px solid rgba(226, 232, 240, 0.9);
+  backdrop-filter: blur(20px);
+  border-bottom-left-radius: 22px;
+  border-bottom-right-radius: 22px;
+}
+
 .button-primary {
   border: none;
   outline: none;
@@ -1578,6 +1668,16 @@ main {
 
 /* Responsive Design for Enhanced Components */
 @media (max-width: 900px) {
+  .navbar-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar-mobile-panel {
+    top: 88px;
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -1712,6 +1812,10 @@ main {
 @media (max-width: 640px) {
   .navbar {
     height: 72px;
+  }
+
+  .navbar-mobile-panel {
+    top: 72px;
   }
 
   main {

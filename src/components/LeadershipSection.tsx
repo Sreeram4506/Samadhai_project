@@ -51,7 +51,7 @@ export const LeadershipSection: React.FC = () => {
           <div className="person-background">
             <h4>Background</h4>
             <p>
-              With over 15 years of experience in technology leadership, Pavan has
+              With over years of experience in technology leadership, Pavan has
               led numerous digital transformation initiatives across various industries.
               His expertise spans from early-stage startups to enterprise-scale implementations,
               with a particular focus on leveraging AI to solve complex business challenges.

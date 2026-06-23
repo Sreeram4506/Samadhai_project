@@ -1,0 +1,4 @@
+- [ ] Update `src/components/Navbar.tsx` to add mobile hamburger button + dropdown nav (React state) and restructure mobile header layout so Contact Us doesn’t overlap.
+- [ ] Update `src/styles.css` with responsive/mobile styles for hamburger + dropdown panel and proper spacing/z-index.
+- [ ] Run `npm run build` (or `npm run dev` if build not available) to ensure TypeScript/React compile succeeds.
+- [ ] Manually verify mobile navbar layout via browser (if needed).
